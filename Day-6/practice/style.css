@@ -1,0 +1,39 @@
+.mainContainer{
+    border-radius: 10px;
+    background-color: rgb(224, 235, 235);
+    width: 100%;
+    height: 90vh;
+    padding: 15px;
+}
+.watch{
+    width:100%;
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+    border-radius: 10px;
+}
+.luxary{
+    border: 10px solid black;
+    text-align: center;
+}
+.contentsContainer {
+    display: flex;
+    align-items: center;
+}
+.divClassContents {
+    width: 15%;
+    height: 15%;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    transition: all 0.5s ease-in-out;
+}
+.divClassContents:hover {
+    border: 1px solid black;
+    transform: scale(1.1);
+}
+button{
+    background-color: rgb(59, 240, 59);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 7px;
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background: #f7faf7;
+        font-family: "Public Sans", sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+      .contentFlex {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .what-do-we-container {
+        width: 90%;
+        max-width: 1200px;
+        background-color: #fff;
+        padding: 40px 80px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-radius: 10px;
+        position: relative;
+        gap: 20px;
+      }
+      .column {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+      }
+      .column img.icon {
+        width: 60px;
+        height: 60px;
+        object-fit: contain;
+        border-radius: 12px;
+        background: #fff;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      }
+      .center-column {
+        flex: 0 0 auto;
+      }
+      .big-circle-img {
+        position: relative;
+        width: 200px;
+        height: 200px;
+      }
+      .big-circle-img img.bg {
+        width: 100%;
+        border-radius: 50%;
+      }
+      .small-circle-img {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 110px;
+        height: 110px;
+      }
+      .small-circle-img img {
+        width: 100%;
+        border-radius: 50%;
+      }
+      .card.main {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        background: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      }
+      .card.main img {
+        width: 70%;
+        height: 70%;
+        object-fit: contain;
+      }
+      @media (max-width: 992px) {
+        .what-do-we-container {
+          padding: 30px 40px;
+        }
+        .big-circle-img {
+          width: 160px;
+          height: 160px;
+        }
+        .small-circle-img {
+          width: 90px;
+          height: 90px;
+        }
+        .card.main {
+          width: 100px;
+          height: 100px;
+        }
+      }
+      @media (max-width: 768px) {
+        .what-do-we-container {
+          flex-direction: column;
+          padding: 20px;
+          gap: 30px;
+        }
+        .column {
+          flex-direction: row;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 20px;
+        }
+        .center-column {
+          order: -1;
+        }
+        .column img.icon {
+          width: 50px;
+          height: 50px;
+        }
+        .big-circle-img {
+          width: 140px;
+          height: 140px;
+        }
+        .small-circle-img {
+          width: 80px;
+          height: 80px;
+        }
+        .card.main {
+          position: static;
+          transform: none;
+          width: 90px;
+          height: 90px;
+          margin: 0 auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="what-do-we-container">
+      <!-- Left column icons -->
+      <div class="column">
+        <img class="icon" src="images/image 85.png" alt="Icon 1" />
+        <img class="icon" src="images/image 85.png" alt="Icon 2" />
+        <img class="icon" src="images/image 85.png" alt="Icon 3" />
+      </div>
+      <!-- Center circle + main icon -->
+      <div class="center-column">
+        <div class="big-circle-img">
+          <img class="bg" src="images/Ellipse 20.png" alt="Outer Circle" />
+          <div class="small-circle-img">
+            <img src="images/Ellipse 20.png" alt="Inner Circle" />
+          </div>
+          <div class="card main">
+            <img src="images/image 87.png" alt="Main Logo" />
+          </div>
+          
+        </div>
+      </div>
+      <!-- Right column icons -->
+      <div class="column">
+        <div class="contentFlex">
+            <img src="images/Vector 7.png" />
+            <img class="icon" src="images/image 85.png" alt="Icon 4" />
+          </div>
+        <img class="icon" src="images/image 85.png" alt="Icon 5" />
+        <img class="icon" src="images/image 85.png" alt="Icon 6" />
+      </div>
+    </div>
+  </body>
+</html>

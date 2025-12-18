@@ -1,0 +1,224 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+  font-family: "Roboto Mono", monospace, "Gill Sans", "Gill Sans MT", Calibri,
+    "Trebuchet MS", sans-serif;
+}
+
+:root {
+  --color-primary: #20282d;
+  --color-secondary: #1f1f25;
+  --color-blue: #0b4df5;
+  --color-sky: #82b440;
+  --color-body: #5d666f;
+  --color-heading-1: #1c2539;
+  --color-title: #141416;
+  --color-heading-dark: #141416;
+  --bg-dark-1: #1e1e20;
+  --color-white: #fff;
+  --color-border: #ddd8f9;
+  --color-success: #3eb75e;
+  --color-danger: #ff0003;
+  --color-warning: #ff8f3c;
+  --color-info: #1ba2db;
+  --color-facebook: #3b5997;
+  --color-twitter: #1ba1f2;
+  --color-youtube: #ed4141;
+  --color-linkedin: #0077b5;
+  --color-pinterest: #e60022;
+  --color-instagram: #c231a1;
+  --color-vimeo: #00adef;
+  --color-twitch: #6441a3;
+  --color-discord: #7289da;
+}
+
+a,
+li {
+  list-style: none;
+  text-decoration: none;
+}
+.commonContainer {
+  /* border: 2px solid red; */
+  max-width: 158rem;
+  width: 100%;
+  margin: 0px auto;
+}
+
+/* common CSS */
+.commonPara {
+    font-size: calc(8px + .5vw);
+    width: fit-content;
+    text-transform: uppercase;
+    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.097);
+    padding: 10px;
+    color: rgba(38, 37, 37, 0.663);
+    font-weight: 600;
+}
+
+.headerContainer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  background-color: var(--color-white);
+  padding: 2rem 0px;
+}
+.headerLogoImg {
+  width: 100%;
+  object-fit: cover;
+}
+
+.navContainer {
+  width: 100%;
+}
+.navUl {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: calc(10px + 1vw);
+}
+.navLinks {
+  font-size: calc(10px + 0.6vw);
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--color-heading-dark);
+  transition: all 0.3s ease-in-out 0.3ms;
+}
+.navLinks:hover {
+  color: var(--color-danger);
+}
+.headerContent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5%;
+}
+.searchIcon {
+  font-size: calc(12px + 1.8vw);
+}
+.btn {
+  background-color: var(--color-primary);
+  color: var(--color-border);
+  padding: 15px 5%;
+  width: 15rem;
+  border-radius: 10px;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+.hamburgerMenu {
+  font-size: 20px;
+  display: none;
+}
+
+.heroImgContainer {
+  width: 100%;
+  position: relative;
+}
+
+.heroImg {
+  width: 100%;
+  object-fit: cover;
+}
+.heroText {
+  max-width: 450px;
+  position: absolute;
+  top: 60%;
+  width: 100%;
+  left: 70%;
+  transform: translate(-50%, -50%);
+}
+.heroText p {
+  font-size: calc(16px + 2vw);
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-heading-dark);
+}
+
+.aboutUsSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 30px 0px;
+}
+.aboutUsSectionLeft {
+  width: 60%;
+  padding: 0px 10%;
+  display: flex;
+  justify-content: end;
+  gap: 10px;
+  align-items: start;
+  flex-direction: column;
+}
+
+.commonH2 {
+    font-size: calc(18px + 1.5vw);
+    color: #1c2539;
+}
+.aboutUsSectionLeftPara-2 {
+    font-size: calc(8px + .7vw);
+    color: #000000ab;
+}
+.LeftSectionInfoDiv {
+    margin-top: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+.information span, h6 {
+    font-size: calc(12px + 0.3vw);
+    color: black;
+}
+.aboutUsSectionRight {
+  width: 50%;
+}
+.aboutUsSectionRightImg {
+  border-radius: 50%;
+  width: 70%;
+  overflow: hidden;
+  margin: 0px auto;
+}
+.aboutUsSectionRightImg img {
+  width: 100%;
+  overflow: hidden;
+  object-fit: cover;
+}
+.aboutUsBtnCont {
+  margin-top: 25px;
+}
+
+.ourLetestService {
+  width: 100%;
+  margin-bottom: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.LetestServiceHeading {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   gap: 20px;
+}
+.latestServicesDiv {
+  display: flex;
+  width: 100%;
+  margin-top: 5rem;
+  align-items: center;
+  gap: 3.5rem;
+  padding: 3rem 2vw;
+  background-color: #e0dede;
+}
+.latestServicesDiv p {
+  font-size: calc(12px + 0.5vw);
+}
+
+

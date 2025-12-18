@@ -1,0 +1,31 @@
+@media (max-width: 642px) {
+  .heroText {
+    max-width: 200px;
+    position: absolute;
+    top: 40%;
+    width: 100%;
+    left: 81%;
+    transform: translate(-50%, -50%);
+  }
+  .heroText p {
+    font-size: calc(16px + 0.5vw);
+  }
+  .btn {
+    background-color: var(--color-primary);
+    color: var(--color-border);
+    padding: 8px 1%;
+    width: 10rem;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+}
+
+@media (max-width: 480px) {
+  .navUl {
+    display: none;
+  }
+  .hamburgerMenu {
+    display: block;
+  }
+}

@@ -1,0 +1,10 @@
+.soham {
+    width: 250px;
+    height: 250px;
+    border: 1px solid black;
+    padding: 10px;
+    background-color: #ff0000;
+    color: rgb(230, 222, 222);
+    display: inline-block;
+}
+
